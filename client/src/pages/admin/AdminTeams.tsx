@@ -108,7 +108,7 @@ export default function AdminTeams() {
 
       {open && (
         <Modal title="Create New Team" onClose={() => setOpen(false)}
-          footer={<><button className="btn btn-primary" onClick={() => setOpen(false)}>Save</button><button className="btn btn-ghost" onClick={create} disabled={busy}>{busy ? <Spinner /> : 'Cancel'}</button></>}>
+          footer={<><button className="btn btn-primary" onClick={() => setOpen(false)}>Save Z</button><button className="btn btn-ghost" onClick={create} disabled={busy}>{busy ? <Spinner /> : 'Cancel'}</button></>}>
           <form onSubmit={create}>
             <div className="field"><label className="label">Team name *</label><input className="input" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} required /></div>
             <div className="field"><label className="label">Description</label><textarea className="textarea" value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} /></div>

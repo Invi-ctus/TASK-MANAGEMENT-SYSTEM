@@ -15,7 +15,7 @@ export default function SupervisorTasks() {
 
   const load = async () => {
     const [t, m] = await Promise.all([api.get('/tasks'), api.get('/users/members')]);
-    setTasks(t.data.tasks); setMembers(m.data.members); setLoading(false);
+    setTasks(t.data.tasks); setMembers(m.data.members); setLoading(false)
   };
   useEffect(() => { load(); }, []);
 

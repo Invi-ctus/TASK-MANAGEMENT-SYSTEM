@@ -62,7 +62,7 @@ export default function AdminSettings() {
           <Field key={k} label={LABELS[k]} value={values[k]} onChange={(v: string) => setValues({ ...values, [k]: v })} desc={settings.find((s) => s.setting_key === k)?.description} />
         ))}
 
-        <div style={{ marginTop: 18 }}><button className="btn btn-primary" onClick={save} disabled={busy}>{busy ? <Spinner /> : 'Save'}</button></div>
+        <div style={{ marginTop: 18 }}><button className="btn btn-primary" onClick={save} disabled={busy}>{busy ? <Spinner /> : 'Savegti'}</button></div>
       </div>
     </div>
   );
