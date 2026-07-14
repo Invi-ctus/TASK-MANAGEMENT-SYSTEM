@@ -15,7 +15,7 @@ const router = Router();
 const clientIp = (req) => (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').toString();
 
 const USER_PUBLIC_FIELDS =
-  'id, full_name, email, role, phone, title, avatar_color, avatar_url, status, last_login_at, created_at';
+  'id, full_name, email, role, phone, title, avatar_color, status, last_login_at, created_at';
 
 async function fetchUser(id) {
   const [rows] = await pool.execute(`SELECT ${USER_PUBLIC_FIELDS} FROM users WHERE id = ?`, [id]);
